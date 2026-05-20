@@ -1,0 +1,83 @@
+{
+  "ConfigInfo": [
+    {
+      "Key": "\u672C\u914D\u7F6E\u6587\u4EF6\u8BF4\u660E"
+    },
+    {
+      "Key": "GateBrine",
+      "Value": "UIPanel\\GateBrine"
+    },
+    {
+      "Key": "LumiereBrine",
+      "Value": "UIPanel\\LumiereBrine"
+    },
+    {
+      "Key": "NervePlainBrine",
+      "Value": "UIPanel\\NervePlainBrine"
+    },
+    {
+      "Key": "AchieveBrine",
+      "Value": "UIPanel\\AchieveBrine"
+    },
+    {
+      "Key": "SashBrine",
+      "Value": "UIPanel\\SashBrine"
+    },
+    {
+      "Key": "NephewBrine",
+      "Value": "UIPanel\\NephewBrine"
+    },
+    {
+      "Key": "TheLogBrine",
+      "Value": "UIPanel\\TheLogBrine"
+    },
+    {
+      "Key": "OrderMyBrine",
+      "Value": "UIPanel\\OrderMyBrine"
+    },
+    {
+      "Key": "VoltageBrine",
+      "Value": "UIPanel\\VoltageBrine"
+    },
+    {
+      "Key": "MoodBrine",
+      "Value": "UIPanel\\MoodBrine"
+    },
+    {
+      "Key": "FluteBrine",
+      "Value": "UIPanel\\FluteBrine"
+    },
+    {
+      "Key": "Ledge",
+      "Value": "UIPanel\\Ledge"
+    },
+    {
+      "Key": "HornUsBrine",
+      "Value": "UIPanel\\HornUsBrine"
+    },
+    {
+      "Key": "PreferentialAnWanBrine",
+      "Value": "UIPanel\\PreferentialAnWanBrine"
+    },
+    {
+      "Key": "TinIfDripBrine",
+      "Value": "UIPanel\\TinIfDripBrine"
+    },
+    {
+      "Key": "IdentifyBrine",
+      "Value": "UIPanel\\IdentifyBrine"
+    },
+    {
+      "Key": "CashOutPanel",
+      "Value": "UIPanel\\ForkOweBrine"
+    },
+    {
+      "Key": "BouleBrine",
+      "Value": "UIPanel\\BouleBrine"
+    },
+    {
+      "Key": "JT_ForkOweBrine",
+      "Value": "UIPanel\\JT_ForkOweBrine"
+    }
+  ]
+}

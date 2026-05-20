@@ -1,0 +1,90 @@
+
+skeleton.png
+size: 391,545
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+flare_2011
+  rotate: false
+  xy: 106, 286
+  size: 149, 129
+  orig: 216, 202
+  offset: 48, 36
+  index: -1
+images/1
+  rotate: true
+  xy: 266, 82
+  size: 77, 108
+  orig: 113, 158
+  offset: 18, 25
+  index: -1
+images/10
+  rotate: false
+  xy: 257, 290
+  size: 132, 88
+  orig: 177, 94
+  offset: 3, 5
+  index: -1
+images/2
+  rotate: true
+  xy: 263, 380
+  size: 163, 113
+  orig: 164, 115
+  offset: 0, 1
+  index: -1
+images/3
+  rotate: false
+  xy: 177, 77
+  size: 87, 104
+  orig: 126, 154
+  offset: 26, 25
+  index: -1
+images/4
+  rotate: true
+  xy: 106, 417
+  size: 126, 155
+  orig: 127, 156
+  offset: 0, 0
+  index: -1
+images/5
+  rotate: false
+  xy: 106, 183
+  size: 173, 101
+  orig: 174, 102
+  offset: 0, 1
+  index: -1
+images/7
+  rotate: false
+  xy: 2, 2
+  size: 173, 129
+  orig: 176, 137
+  offset: 1, 6
+  index: -1
+images/8
+  rotate: true
+  xy: 177, 5
+  size: 70, 124
+  orig: 70, 124
+  offset: 0, 0
+  index: -1
+images/9
+  rotate: false
+  xy: 281, 161
+  size: 108, 127
+  orig: 108, 127
+  offset: 0, 0
+  index: -1
+tiao_00
+  rotate: true
+  xy: 2, 133
+  size: 410, 102
+  orig: 410, 102
+  offset: 0, 0
+  index: -1
+zuans
+  rotate: false
+  xy: 303, 6
+  size: 78, 74
+  orig: 78, 74
+  offset: 0, 0
+  index: -1

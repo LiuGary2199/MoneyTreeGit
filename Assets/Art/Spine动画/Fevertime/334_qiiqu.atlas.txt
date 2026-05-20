@@ -1,0 +1,76 @@
+
+334_qiiqu.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ahhhh
+  rotate: false
+  xy: 1474, 420
+  size: 74, 99
+  orig: 74, 99
+  offset: 0, 0
+  index: -1
+caih
+  rotate: false
+  xy: 301, 75
+  size: 539, 250
+  orig: 539, 250
+  offset: 0, 0
+  index: -1
+fevertime
+  rotate: false
+  xy: 1060, 64
+  size: 609, 348
+  orig: 609, 348
+  offset: 0, 0
+  index: -1
+fevertime_1
+  rotate: false
+  xy: 944, 414
+  size: 528, 598
+  orig: 528, 598
+  offset: 0, 0
+  index: -1
+fh1
+  rotate: false
+  xy: 2, 2
+  size: 55, 23
+  orig: 55, 23
+  offset: 0, 0
+  index: -1
+tytzi
+  rotate: false
+  xy: 1002, 8
+  size: 56, 404
+  orig: 56, 404
+  offset: 0, 0
+  index: -1
+xiaoxx
+  rotate: false
+  xy: 2, 27
+  size: 297, 298
+  orig: 297, 298
+  offset: 0, 0
+  index: -1
+xingdian
+  rotate: false
+  xy: 842, 185
+  size: 158, 140
+  orig: 158, 140
+  offset: 0, 0
+  index: -1
+xx
+  rotate: false
+  xy: 1474, 521
+  size: 490, 491
+  orig: 490, 491
+  offset: 0, 0
+  index: -1
+yun
+  rotate: false
+  xy: 2, 327
+  size: 940, 685
+  orig: 940, 685
+  offset: 0, 0
+  index: -1

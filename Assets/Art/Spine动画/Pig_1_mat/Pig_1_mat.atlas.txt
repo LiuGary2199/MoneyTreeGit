@@ -1,0 +1,27 @@
+
+Pig_1_mat.png
+size: 711,643
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mat_oo
+  rotate: true
+  xy: 500, 2
+  size: 639, 209
+  orig: 641, 211
+  offset: 1, 1
+  index: -1
+mat_shadow_1
+  rotate: true
+  xy: 2, 111
+  size: 530, 270
+  orig: 558, 293
+  offset: 13, 16
+  index: -1
+mat_shadow_3
+  rotate: true
+  xy: 274, 14
+  size: 627, 224
+  orig: 644, 243
+  offset: 12, 8
+  index: -1

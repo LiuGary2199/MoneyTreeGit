@@ -1,0 +1,90 @@
+
+level.png
+size: 477,830
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 259, 449
+  size: 67, 44
+  orig: 69, 46
+  offset: 1, 1
+  index: -1
+2222
+  rotate: false
+  xy: 394, 120
+  size: 42, 42
+  orig: 44, 44
+  offset: 1, 1
+  index: -1
+333
+  rotate: true
+  xy: 397, 451
+  size: 42, 43
+  orig: 45, 45
+  offset: 2, 1
+  index: -1
+4444
+  rotate: false
+  xy: 394, 76
+  size: 41, 42
+  orig: 43, 44
+  offset: 1, 1
+  index: -1
+7
+  rotate: true
+  xy: 394, 22
+  size: 52, 33
+  orig: 54, 35
+  offset: 1, 1
+  index: -1
+8
+  rotate: false
+  xy: 328, 450
+  size: 67, 43
+  orig: 69, 45
+  offset: 1, 1
+  index: -1
+flare_2011
+  rotate: false
+  xy: 394, 164
+  size: 65, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+hd
+  rotate: false
+  xy: 243, 231
+  size: 211, 215
+  orig: 213, 217
+  offset: 1, 1
+  index: -1
+kk
+  rotate: false
+  xy: 2, 203
+  size: 239, 243
+  orig: 241, 245
+  offset: 1, 1
+  index: -1
+shuyez
+  rotate: false
+  xy: 2, 448
+  size: 255, 380
+  orig: 255, 381
+  offset: 0, 0
+  index: -1
+shuyez_00000
+  rotate: false
+  xy: 259, 495
+  size: 216, 333
+  orig: 255, 381
+  offset: 19, 12
+  index: -1
+zhugan
+  rotate: true
+  xy: 2, 2
+  size: 199, 390
+  orig: 201, 392
+  offset: 1, 1
+  index: -1

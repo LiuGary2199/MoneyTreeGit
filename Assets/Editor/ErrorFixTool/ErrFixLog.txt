@@ -1,0 +1,292 @@
+﻿========================================
+修复时间：2026-04-10 11:42:37
+========================================
+
+【文件】Assets\CashOut\ZT\CashOutManager.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：MonoSingleton< → WingAdversity<
+  ├─ 位置：第16行（泛型形式）
+  ├─ 替换前：MonoSingleton<
+  └─ 替换后：WingAdversity<
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：MonoSingleton → WingAdversity
+  ├─ 位置：第16行（普通形式）
+  ├─ 替换前：MonoSingleton
+  └─ 替换后：WingAdversity
+
+【文件】Assets\CashOut\JT\JT_CashOutPanel.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：BaseUIForms → TintUIAware
+  ├─ 位置：第9行（普通形式）
+  ├─ 替换前：BaseUIForms
+  └─ 替换后：TintUIAware
+
+【文件】Assets\CashOut\ZJT_Manager.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：MonoSingleton< → WingAdversity<
+  ├─ 位置：第8行（泛型形式）
+  ├─ 替换前：MonoSingleton<
+  └─ 替换后：WingAdversity<
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：MonoSingleton → WingAdversity
+  ├─ 位置：第8行（普通形式）
+  ├─ 替换前：MonoSingleton
+  └─ 替换后：WingAdversity
+
+【文件】Assets\CashOut\ZT\CashOutPanel.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：BaseUIForms → TintUIAware
+  ├─ 位置：第12行（普通形式）
+  ├─ 替换前：BaseUIForms
+  └─ 替换后：TintUIAware
+
+========================================
+本次修复统计：
+- 修复文件数：6
+- 修复名称数：3
+- 总替换次数：6
+- 正向替换：6次
+- 反向替换：0次
+========================================
+
+
+========================================
+修复时间：2026-04-10 11:48:45
+========================================
+
+【文件】Assets\Script\CommonTool\Audio\BongoDot.cs
+  ├─ 替换类型：反向替换（值→键）
+  ├─ 替换：MusicType → BongoSkin
+  ├─ 位置：第297行、第302行、第317行、第322行（普通形式）
+  ├─ 替换前：MusicType
+  └─ 替换后：BongoSkin
+
+========================================
+本次修复统计：
+- 修复文件数：6
+- 修复名称数：1
+- 总替换次数：4
+- 正向替换：0次
+- 反向替换：4次
+========================================
+
+
+========================================
+修复时间：2026-04-10 11:51:02
+========================================
+
+【文件】Assets\CashOut\ZT\CashOutManager.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：SaveDataManager → KindShipRespect
+  ├─ 位置：第42行、第43行、第138行、第192行、第203行...等20处（普通形式）
+  ├─ 替换前：SaveDataManager
+  └─ 替换后：KindShipRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NetInfoMgr → RatHuskDot
+  ├─ 位置：第53行、第100行、第126行、第127行、第129行（普通形式）
+  ├─ 替换前：NetInfoMgr
+  └─ 替换后：RatHuskDot
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NotificationManager → PigmentationRespect
+  ├─ 位置：第54行、第55行、第57行（普通形式）
+  ├─ 替换前：NotificationManager
+  └─ 替换后：PigmentationRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：PostEventScript → PalmMusicTedium
+  ├─ 位置：第156行、第405行、第544行、第958行（普通形式）
+  ├─ 替换前：PostEventScript
+  └─ 替换后：PalmMusicTedium
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：CConfig → CTycoon
+  ├─ 位置：第273行、第306行（普通形式）
+  ├─ 替换前：CConfig
+  └─ 替换后：CTycoon
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NetWorkManager → RatSameRespect
+  ├─ 位置：第294行、第375行、第444行、第498行、第550行...等12处（普通形式）
+  ├─ 替换前：NetWorkManager
+  └─ 替换后：RatSameRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：ToastManager → LedgeRespect
+  ├─ 位置：第346行、第363行、第479行、第526行（普通形式）
+  ├─ 替换前：ToastManager
+  └─ 替换后：LedgeRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：AdjustInitManager → DigestParkRespect
+  ├─ 位置：第656行（普通形式）
+  ├─ 替换前：AdjustInitManager
+  └─ 替换后：DigestParkRespect
+
+【文件】Assets\CashOut\ZT\CashOutPanel.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NetInfoMgr → RatHuskDot
+  ├─ 位置：第94行、第95行、第98行、第101行、第138行...等7处（普通形式）
+  ├─ 替换前：NetInfoMgr
+  └─ 替换后：RatHuskDot
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：SaveDataManager → KindShipRespect
+  ├─ 位置：第145行、第229行、第249行（普通形式）
+  ├─ 替换前：SaveDataManager
+  └─ 替换后：KindShipRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：GamePanel → GateBrine
+  ├─ 位置：第166行、第167行（普通形式）
+  ├─ 替换前：GamePanel
+  └─ 替换后：GateBrine
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：ToastManager → LedgeRespect
+  ├─ 位置：第219行、第224行、第246行、第524行（普通形式）
+  ├─ 替换前：ToastManager
+  └─ 替换后：LedgeRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：PostEventScript → PalmMusicTedium
+  ├─ 位置：第587行（普通形式）
+  ├─ 替换前：PostEventScript
+  └─ 替换后：PalmMusicTedium
+
+【文件】Assets\CashOut\ZT\CashOutEnter.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：UIManager → UIRespect
+  ├─ 位置：第30行（普通形式）
+  ├─ 替换前：UIManager
+  └─ 替换后：UIRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：GamePanel → GateBrine
+  ├─ 位置：第32行、第33行（普通形式）
+  ├─ 替换前：GamePanel
+  └─ 替换后：GateBrine
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NetInfoMgr → RatHuskDot
+  ├─ 位置：第52行（普通形式）
+  ├─ 替换前：NetInfoMgr
+  └─ 替换后：RatHuskDot
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：MusicMgr → BongoDot
+  ├─ 位置：第80行（普通形式）
+  ├─ 替换前：MusicMgr
+  └─ 替换后：BongoDot
+
+【文件】Assets\Script\Util\GameUtil.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NetInfoMgr → RatHuskDot
+  ├─ 位置：第21行、第38行、第43行、第47行（普通形式）
+  ├─ 替换前：NetInfoMgr
+  └─ 替换后：RatHuskDot
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：SaveDataManager → KindShipRespect
+  ├─ 位置：第38行、第43行、第47行（普通形式）
+  ├─ 替换前：SaveDataManager
+  └─ 替换后：KindShipRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：CConfig → CTycoon
+  ├─ 位置：第38行、第43行、第47行（普通形式）
+  ├─ 替换前：CConfig
+  └─ 替换后：CTycoon
+
+========================================
+本次修复统计：
+- 修复文件数：8
+- 修复名称数：11
+- 总替换次数：87
+- 正向替换：87次
+- 反向替换：0次
+========================================
+
+
+========================================
+修复时间：2026-04-10 11:51:07
+========================================
+
+【文件】Assets\_DevTools\_MrYuToolBox\Editor\BuildEditScript.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NetInfoMgr → RatHuskDot
+  ├─ 位置：第47行、第72行、第211行、第212行、第213行...等8处（普通形式）
+  ├─ 替换前：NetInfoMgr
+  └─ 替换后：RatHuskDot
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：ADManager → ADRespect
+  ├─ 位置：第57行、第62行、第67行、第160行、第161行...等6处（普通形式）
+  ├─ 替换前：ADManager
+  └─ 替换后：ADRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：AdjustInitManager → DigestParkRespect
+  ├─ 位置：第176行、第180行、第185行、第188行（普通形式）
+  ├─ 替换前：AdjustInitManager
+  └─ 替换后：DigestParkRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：RateUsManager → HornOnRespect
+  ├─ 位置：第190行、第192行、第196行、第199行（普通形式）
+  ├─ 替换前：RateUsManager
+  └─ 替换后：HornOnRespect
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：CConfig → CTycoon
+  ├─ 位置：第213行、第214行、第215行、第216行、第220行...等7处（普通形式）
+  ├─ 替换前：CConfig
+  └─ 替换后：CTycoon
+
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：NetWorkManager → RatSameRespect
+  ├─ 位置：第227行、第241行、第243行、第251行、第253行（普通形式）
+  ├─ 替换前：NetWorkManager
+  └─ 替换后：RatSameRespect
+
+【文件】Assets\_DevTools\_MrYuToolBox\Editor\SuperBuildWindow.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：GetSystemData → WebSystemShip
+  ├─ 位置：第101行、第110行（普通形式）
+  ├─ 替换前：GetSystemData
+  └─ 替换后：WebSystemShip
+
+========================================
+本次修复统计：
+- 修复文件数：10
+- 修复名称数：7
+- 总替换次数：36
+- 正向替换：36次
+- 反向替换：0次
+========================================
+
+
+========================================
+修复时间：2026-04-10 11:51:12
+========================================
+
+【文件】Assets\_DevTools\_MrYuToolBox\Editor\BuildEditScript.cs
+  ├─ 替换类型：正向替换（键→值）
+  ├─ 替换：SaveDataManager → KindShipRespect
+  ├─ 位置：第232行（普通形式）
+  ├─ 替换前：SaveDataManager
+  └─ 替换后：KindShipRespect
+
+========================================
+本次修复统计：
+- 修复文件数：10
+- 修复名称数：1
+- 总替换次数：1
+- 正向替换：1次
+- 反向替换：0次
+========================================
+
+
