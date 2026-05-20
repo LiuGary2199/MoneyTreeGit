@@ -140,7 +140,7 @@ public class CashOutManager : WingAdversity<CashOutManager>
         _CashOutEnter?.UpdateMoney();
 
         int oldlevel = PlayerPrefs.GetInt("SendLevelChanged", 0);
-        int newlevel = (int)(Money / 100);
+        int newlevel = (int)(Money / 20);
         if (newlevel > oldlevel)
         {
             AIGamePlusManager.WebOpposite().SendLevelChanged(newlevel);
